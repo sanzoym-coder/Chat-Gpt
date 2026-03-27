@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPT Clone UI</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background-color: #343541;
+      color: white;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 260px;
+      background-color: #202123;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .new-chat {
+      border: 1px solid #565869;
+      padding: 12px;
+      border-radius: 6px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .chat-list {
+      flex: 1;
+    }
+
+    .chat-item {
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      background-color: #2a2b32;
+    }
+
+    /* Main Chat Area */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .chat-box {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .message {
+      padding: 12px 15px;
+      border-radius: 10px;
+      max-width: 60%;
+      font-size: 14px;
+    }
+
+    .bot {
+      background-color: #444654;
+      align-self: flex-start;
+    }
+
+    .user {
+      background-color: #10a37f;
+      align-self: flex-end;
+    }
+
+    /* Input Area */
+    .input-area {
+      padding: 15px;
+      background-color: #40414f;
+      display: flex;
+    }
+
+    .input-box {
+      flex: 1;
+      padding: 12px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+      background-color: #343541;
+      color: white;
+    }
+
+    .send-btn {
+      margin-left: 10px;
+      padding: 12px 20px;
+      border-radius: 6px;
+      border: none;
+      background-color: #10a37f;
+      color: white;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      padding: 15px;
+      border-bottom: 1px solid #565869;
+      font-size: 18px;
+      background-color: #343541;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <div class="new-chat">+ New Chat</div>
+    <div class="chat-list">
+      <div class="chat-item">Chat 1</div>
+      <div class="chat-item">Chat 2</div>
+      <div class="chat-item">Chat 3</div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="top-bar">ChatGPT</div>
+
+    <div class="chat-box">
+      <div class="message bot">Hello! How can I help you today?</div>
+      <div class="message user">Can you help me with HTML and CSS?</div>
+      <div class="message bot">Yes! This is a ChatGPT UI clone made only with HTML and CSS.</div>
+    </div>
+
+    <div class="input-area">
+      <input class="input-box" type="text" placeholder="Type your message..." />
+      <button class="send-btn">Send</button>
+    </div>
+  </div>
+</body>
+</html>
